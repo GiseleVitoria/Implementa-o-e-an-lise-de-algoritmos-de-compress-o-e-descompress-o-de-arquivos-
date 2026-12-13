@@ -11,7 +11,7 @@ Os resultados demonstraram que a codificação por palavra apresentou maior efic
 O projeto possibilitou a aplicação prática de conceitos de algoritmos, estruturas de dados, manipulação de arquivos e análise de desempenho computacional.
 
 ---
-## Sobre o programa 
+##### Sobre o programa 
 Programa é desenvolvido em Python. 
 
 Os arquivos do programa devem ficar na mesma pasta, os arquivos de entrada e os arquivos gerados são armazenados na mesma pasta. O arquivo a ser executado é o main.py.  
